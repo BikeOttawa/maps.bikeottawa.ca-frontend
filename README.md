@@ -1,4 +1,8 @@
 # maps.bikeottawa.ca-frontend
+
+> [!NOTE]
+> **Archived.** Superseded by [bikeottawa-maps](https://github.com/BikeOttawa/bikeottawa-maps), the new Bike Ottawa Maps. Its maps (traffic stress, routing, isochrones, winter cycling, collisions) carry on there.
+
 Static frontend for maps.bikeottawa.ca.
 Requires [maps.bikeottawa.ca-backend](https://github.com/BikeOttawa/maps.bikeottawa.ca-backend) to run on the server for Routing and Isochrones apps to work
 
